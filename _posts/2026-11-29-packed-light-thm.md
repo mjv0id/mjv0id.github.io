@@ -78,7 +78,8 @@ the script implemented a keylogger that captured individual keystrokes and sent 
 the destination was: 
 
 ```python
-C2_URL = "http://byte-lotus-hotel.thm:8080/"```
+C2_URL = "http://byte-lotus-hotel.thm:8080/"
+```
 
 the script also contained a custom XOR function:
 
@@ -103,7 +104,7 @@ the most important function was `sendltr()`, which can be summarized as:
 
 the exfiltred data was stored in a cookie named `hotel_sess_state`.
 
-![cookie wireshark](/assets/img/cookie.png)
+![cookie wireshark](/assets/img/cookies.png)
 
 each keystroke triggered a separate call to sendltr(). since the XOR operation starts its index at zero on every invocation, each single-byte character was XORed with the first byte of the key.
 
