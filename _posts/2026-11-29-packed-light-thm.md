@@ -168,7 +168,7 @@ for cookie in cookies:
 
 print("".join(recovered))
 ``` 
-script repo: https://github.com/mjv0id/base64-recover
+[view the script source code on my github](https://github.com/mjv0id/base64-recover)
 
 ### final result
 
